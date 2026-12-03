@@ -1,0 +1,86 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(https://i.pinimg.com/736x/f1/20/29/f120291369657f809507ef918140ffa8.jpg);
+}
+#back{
+    margin:auto;
+    padding: 60px;
+    background-color: #38261e;
+    width: 800px;
+    height: 1000px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+    width: 80%;
+    box-sizing: border-box;
+
+    animation: roi 15s ease-in-out infinite alternate;
+}
+#krutiashka{
+    position:absolute;
+    top: -20%;
+    left: -20%;
+    width: 160%;
+    height: 160%;
+
+    background-image: url(https://i.pinimg.com/736x/f6/20/67/f620674fc9ca840be2a29f50bd932992.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    animation: spin 30s linear
+    infinite;
+
+    z-index: 0;
+    pointer-events: none;
+
+}
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes roi {
+    0% {
+        border-radius: 20px;
+    }
+    50% {
+        border-radius: 15% 17% 19% 17%;
+    }
+    100% {
+        border-radius: 20px;
+    }
+
+
+
+}
+
+.All-coffee {
+width: 250px;
+height: 200px;
+margin: 35px;
+padding: 20px;
+border-radius: 30px;
+border: 3px solid black;
+background-color: #5e4331;
+
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+
+z-index: 1;
+position: relative;
+}
